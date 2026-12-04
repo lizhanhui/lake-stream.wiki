@@ -1,6 +1,6 @@
 # Deployment on AWS: RTO, RPO, and Data Reliability
 
-*4 December 2026 · Stream replication factor 1, 2, and 3 · Single region, Amazon S3 Standard*
+*4 December 2026 · Stream replication factor 1, 2, and 3 · Single region, Amazon S3 Standard · [中文](RTO-RPO-Reliability-zh-CN)*
 
 ## Contents
 
